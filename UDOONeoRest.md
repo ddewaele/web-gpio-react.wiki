@@ -66,10 +66,10 @@ curl -v http://localhost:4567/lazyrest/gpio/143/value/1
 
 ### checking versions
 
-To get versions of gems: gem list
-To find if anything needs updating: gem outdated
-To update all: gem update
-To update this gem: gem update udooneorest
+- To get versions of gems: ```gem list```
+- To find if anything needs updating: ```gem outdated```
+- To update all: ```gem update```
+- To update this gem: ```gem update udooneorest```
 
 
 
